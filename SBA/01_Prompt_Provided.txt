@@ -1,0 +1,4 @@
+I am a junior marketing analyst tasked with creating a report on website
+ traffic, clicks, and sales resulting from a blog post about the best gifts 
+ for toddlers. Assuming the blog post was successful in driving traffic, clicks, 
+ and sales, write me a short report with three main points with realistic data. 
