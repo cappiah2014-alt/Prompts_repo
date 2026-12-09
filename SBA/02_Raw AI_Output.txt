@@ -1,0 +1,119 @@
+Performance Report: "Best Gifts for Toddlers" Blog Post 
+
+Reporting Period: November 1 – November 30, 2026 (30 Days) 
+
+Subject: Content Attribution & Revenue Impact Analysis 
+
+Executive Overview 
+
+The "Best Gifts for Toddlers" gift guide exceeded Q4 content benchmarks across acquisition, engagement, and conversion. High-intent organic search traffic combined with embedded product comparison modules drove 38,400 pageviews and $41,850 in attributed gross sales within its first 30 days of publication. 
+
+Key Metric 
+
+Performance 
+
+Site Benchmark 
+
+Variance 
+
+Total Pageviews 
+
+38,400 
+
+12,500 
+
++207% 
+
+Unique Visitors 
+
+31,200 
+
+10,200 
+
++206% 
+
+Outbound Product Clicks 
+
+5,616 
+
+1,224 
+
++359% 
+
+Product Click-Through Rate (CTR) 
+
+18.0% 
+
+12.0% 
+
++6.0 pts 
+
+Attributed Orders 
+
+620 
+
+184 
+
++237% 
+
+Click-to-Purchase Conversion Rate 
+
+11.0% 
+
+8.5% 
+
++2.5 pts 
+
+Overall Visitor Conversion Rate 
+
+1.99% 
+
+1.40% 
+
++0.59 pts 
+
+Average Order Value (AOV) 
+
+$67.50 
+
+$58.00 
+
++16.4% 
+
+Total Attributed Revenue 
+
+$41,850 
+
+$10,672 
+
++292% 
+
+1. High-Intent Organic Search Fueled Sustainable Traffic Growth 
+
+Rather than relying on short-lived social media spikes, traffic scaled steadily throughout November as the post captured top-three search rankings for seasonal gift queries. 
+
+Channel Breakdown: 72% of unique visitors (22,464) arrived via Organic Search, followed by 16% via Pinterest/Social (4,992), 8% via Email Newsletter (2,496), and 4% Direct (1,248). 
+
+Engagement Quality: Visitors spent an average of 3 minutes and 42 seconds on the page with a 34% bounce rate (compared to the blog average of 58%), indicating strong alignment between reader search intent and the guide's age-segmented recommendations. 
+
+2. In-Line Comparison Tables Outperformed Standard Text Links 
+
+Of the 31,200 unique visitors, 5,616 clicked through to a product detail page, yielding an 18.0% outbound product CTR (well above our 12.0% content baseline). 
+
+Top-Performing Placements: The "Quick Comparison" summary table positioned above the fold generated 41% of all product clicks, while embedded "Shop Now" callout buttons accounted for 47%. Inline text hyperlinks contributed only 12%. 
+
+Category Interest: Interactive sensory toys and wooden Montessori playsets captured 64% of total clicks, signaling clear buyer preference for screen-free, developmental gifts. 
+
+3. Multi-Item Gift Buying Drove Above-Average Order Values and Revenue 
+
+Traffic from the guide converted at 1.99% overall (620 completed orders from 31,200 visitors), outperforming our standard editorial conversion benchmark of 1.40%. 
+
+Basket Size Expansion: Readers who entered the store through the blog post purchased an average of 1.8 items per order, lifting AOV to $67.50 (+16.4% above the site-wide average). Many shoppers paired a primary gift (e.g., a balance bike or play kitchen) with lower-cost stocking stuffers featured in the post's "Under $25" section. 
+
+Revenue Contribution: The post generated $41,850 in direct last-click revenue ($1.34 in revenue per unique blog visitor), making it the highest-grossing editorial asset of Q4 to date. 
+
+Recommended Next Steps 
+
+Paid Amplification: Allocate retargeting budget toward the 4,996 visitors who clicked a product link but did not complete checkout. 
+
+Template Replication: Standardize the above-the-fold comparison table and "Under $25" add-on section across upcoming holiday gift guides. 
